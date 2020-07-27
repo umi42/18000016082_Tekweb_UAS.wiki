@@ -31,5 +31,8 @@ berikut-berikut langkah-langkahnya :
 
     * Menyediakan Data pada API
 
-6.    maka hasilnya akan terlihat seperti ini :
+6.  Berikut isi data folder tersebut dengan file-file berikut ini 👍 
+
+
+7.    maka hasilnya akan terlihat seperti ini :
     
